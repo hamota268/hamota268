@@ -91,7 +91,7 @@
       <ul>
         <li>🛠️ <a href="https://github.com/hamota268/LASL"><b>LASL (Graduation Project)</b></a><br/>A live sign language translator to English and Arabic.</li>
         <li>🛠️ <a href="https://github.com/hamota268/Capture-The-Flag"><b>Capture The Flag Repository</b></a><br/>A centralized repository for my CTF write-ups and security challenges.</li>
-        <li>🛠️ <b>SentinelForge — Purple Team Validation & Detection Engineering</b><br/>A repeatable validation framework designed to simulate attacks, verify defensive detection, investigate telemetry evidence, improve detection logic, and prove improvements with retests. <i>(In Development)</i></li>
+        <li>🛠️ <a href="https://github.com/hamota268/sentinelforge"><b>SentinelForge — Purple Team Validation & Detection Engineering</b><br/>A repeatable validation framework designed to simulate attacks, verify defensive detection, investigate telemetry evidence, improve detection logic, and prove improvements with retests. <i>(In Development)</i></li>
       </ul>
     </td>
   </tr>
