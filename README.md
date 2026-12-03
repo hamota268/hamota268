@@ -91,7 +91,9 @@
         <ul>
           <li>🛠️ <a href="https://github.com/hamota268/LASL"><b>LASL (Graduation Project)</b></a><br/>A live sign language translator to English and Arabic.</li>
           <li>🛠️ <a href="https://github.com/hamota268/Capture-The-Flag"><b>Capture The Flag Repository</b></a><br/>A centralized repository for my CTF write-ups and security challenges.</li>
-          <li>🛠️ <a href="https://github.com/hamota268/sentinelforge"><b>SentinelForge — Purple Team Validation & Detection Engineering</b></a><br/>A repeatable validation framework designed to simulate attacks, verify defensive detection, investigate telemetry evidence, improve detection logic, and prove improvements with retests. <i>(In Development)</i></li>
+          <li>🛠️ <a href="https://github.com/hamota268/sentinelforge"><b>SentinelForge — Purple Team Validation & Detection Engineering</b></a><br/>A repeatable validation framework designed to simulate attacks, verify defensive detection, investigate telemetry evidence, improve detection logic, and prove improvements with retests. <i>(In Development)</i>
+            <li>🛠️ <a href="https://github.com/hamota268/H-CRACKER"><b>H-CRACKER</b></a><br/>A CLI tool that resolves MD5, SHA1, and SHA256 hashes against the two most famous password lists on the internet — the 10k Most Common list and RockYou — using a sorted hash index and binary search. No cloud, no API keys, no waiting on a server. Just you, your terminal, and ~14 million passwords.</li>
+          </li>
         </ul>
     </td>
   </tr>
